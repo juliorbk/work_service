@@ -12,7 +12,14 @@ export const BRAND = {
   phoneDisplay: '0424-6042538',
   whatsappNumber: '584246042538',
   email: 'workservicesmcbo@gmail.com',
+  addressLine: 'Av 3Y Plaza San Martín CC Los Pirineos, Sector Bella Vista',
+  addressCity: 'Maracaibo',
+  addressState: 'Zulia',
+  addressCountry: 'Venezuela',
 } as const;
+
+/** Dirección completa en una sola línea. */
+export const FULL_ADDRESS = `${BRAND.addressLine}, ${BRAND.addressCity}, ${BRAND.addressState}, ${BRAND.addressCountry}`;
 
 /**
  * URL canonica del sitio, sin barra final. Se usa en canonical, Open Graph,

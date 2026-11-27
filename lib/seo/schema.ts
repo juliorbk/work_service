@@ -17,7 +17,9 @@ export function localBusinessSchema() {
       'Coworking, oficinas privadas y salas de conferencias en Maracaibo. Soporte incluido, internet con respaldo y disponibilidad 24 horas.',
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Maracaibo',
+      streetAddress: BRAND.addressLine,
+      addressLocality: BRAND.addressCity,
+      addressRegion: BRAND.addressState,
       addressCountry: 'VE',
     },
     areaServed: {

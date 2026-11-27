@@ -5,15 +5,21 @@ import {
   Mail,
   Clock,
   CalendarCheck,
+  MapPin,
   ArrowRight,
 } from "lucide-react";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { AnimatedLogo } from "@/components/ui/animated-logo";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
-import { BRAND, whatsappUrl } from "@/lib/site-config";
+import { BRAND, FULL_ADDRESS, whatsappUrl } from "@/lib/site-config";
 
 const contactInfo = [
+  {
+    icon: MapPin,
+    label: "Dirección",
+    value: FULL_ADDRESS,
+  },
   {
     icon: WhatsAppIcon,
     label: "WhatsApp",

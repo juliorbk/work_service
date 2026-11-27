@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Instagram, MapPin, Mail } from "lucide-react";
-import { BRAND, whatsappUrl } from "@/lib/site-config";
+import { BRAND, FULL_ADDRESS, whatsappUrl } from "@/lib/site-config";
 import { AnimatedLogo } from "@/components/ui/animated-logo";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
 
@@ -99,8 +99,7 @@ export function FooterSection() {
             <div className="flex items-start gap-2 text-sm text-secondary">
               <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
               <span className="text-left lg:text-right lg:max-w-[260px]">
-                Servicio de coworking y oficinas para tu empresa, donde la
-                necesites.
+                {FULL_ADDRESS}
               </span>
             </div>
             <div className="flex flex-col sm:flex-row sm:items-center sm:gap-6">

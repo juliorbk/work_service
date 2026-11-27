@@ -33,7 +33,7 @@ export const PRIVACY_POLICY: LegalDocument = {
       id: 'responsable',
       heading: '1. Responsable del tratamiento',
       paragraphs: [
-        'Work Services Tu Aliado Estratégico C.A. (“Work Services”), con domicilio en la ciudad de Maracaibo, estado Zulia, Venezuela, es el responsable del tratamiento de los datos personales recopilados a través de este sitio web, de nuestros formularios de reserva y de nuestros canales de contacto.',
+        'Work Services Tu Aliado Estratégico C.A. (“Work Services”), con domicilio en la Av 3Y Plaza San Martín CC Los Pirineos, Sector Bella Vista, Maracaibo, estado Zulia, Venezuela, es el responsable del tratamiento de los datos personales recopilados a través de este sitio web, de nuestros formularios de reserva y de nuestros canales de contacto.',
         'Tratamos tus datos de conformidad con la Ley Orgánica de Protección de Datos Personales de la República Bolivariana de Venezuela y las demás normas aplicables.',
         'Puedes contactarnos en cualquier momento por correo electrónico a workservicesmcbo@gmail.com o por WhatsApp al 0424-6042538.',
       ],
@@ -158,7 +158,7 @@ export const TERMS_OF_SERVICE: LegalDocument = {
       id: 'identificacion',
       heading: '1. Identificación del prestador del servicio',
       paragraphs: [
-        'Este sitio web es operado por Work Services Tu Aliado Estratégico C.A. (“Work Services”), con domicilio en la ciudad de Maracaibo, estado Zulia, Venezuela.',
+        'Este sitio web es operado por Work Services Tu Aliado Estratégico C.A. (“Work Services”), con domicilio en la Av 3Y Plaza San Martín CC Los Pirineos, Sector Bella Vista, Maracaibo, estado Zulia, Venezuela.',
         'Para cualquier comunicación puedes escribirnos a workservicesmcbo@gmail.com o por WhatsApp al 0424-6042538.',
         'Las referencias en estos Términos a “Work Services”, “nosotros” o “el servicio” comprenden los espacios de trabajo que ofrecemos: oficinas privadas, salas de conferencias, salones de reuniones y puestos de trabajo en áreas compartidas.',
       ],

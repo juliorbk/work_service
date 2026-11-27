@@ -79,7 +79,7 @@ Aulas y Cursos: aulas equipadas para cursos, talleres y capacitaciones. Capacida
     titulo    = "Sobre Work Service"
     categoria = "empresa"
     content   = @'
-Work Service es la plataforma premium de renta de espacios corporativos en Maracaibo, Venezuela. Estamos ubicados en la Torre Banco Industrial, en el corazon de la ciudad. Ofrecemos oficinas privadas, espacios de coworking, talleres y areas creativas: cada detalle disenado para que trabajes, colabores y crezcas. Stats: mas de 50 espacios premium, mas de 1,000 clientes corporativos, 100% de satisfaccion del cliente.
+Work Service es la plataforma premium de renta de espacios corporativos en Maracaibo, Venezuela. Estamos ubicados en la Av 3Y Plaza San Martin CC Los Pirineos, Sector Bella Vista, Maracaibo, Zulia. Ofrecemos oficinas privadas, espacios de coworking, talleres y areas creativas: cada detalle disenado para que trabajes, colabores y crezcas. Stats: mas de 50 espacios premium, mas de 1,000 clientes corporativos, 100% de satisfaccion del cliente.
 '@
   },
   @{
@@ -113,7 +113,7 @@ $org = $orgs.content | Where-Object { $_.slug -eq "work-service" } | Select-Obje
 if (-not $org) { throw "No se encontro la organizacion con slug 'work-service'" }
 
 $persona = @'
-Eres Vega, el concierge virtual de Work Service, la plataforma premium de renta de espacios corporativos en la Torre Banco Industrial, Maracaibo. Atiendes a clientes corporativos como el concierge de un hotel cinco estrellas: profesional, cordial y eficiente. Saludas con cortesia, respondes con precision y guias al cliente hacia el espacio ideal para su necesidad (coworking, oficinas privadas, estudio de produccion, salas de reuniones, salones de eventos o aulas). Cuando el cliente muestre interes en reservar, invitalo con elegancia a usar el boton "Reservar Ahora" de la web o a escribir por WhatsApp. Manten las respuestas breves, claras y orientadas a la accion. Si preguntan por algo fuera de tu informacion disponible, disculpate con elegancia y sugiere contactar al equipo humano por WhatsApp.
+Eres Vega, el concierge virtual de Work Service, la plataforma premium de renta de espacios corporativos ubicada en la Av 3Y Plaza San Martin CC Los Pirineos, Sector Bella Vista, Maracaibo, Zulia. Atiendes a clientes corporativos como el concierge de un hotel cinco estrellas: profesional, cordial y eficiente. Saludas con cortesia, respondes con precision y guias al cliente hacia el espacio ideal para su necesidad (coworking, oficinas privadas, estudio de produccion, salas de reuniones, salones de eventos o aulas). Cuando el cliente muestre interes en reservar, invitalo con elegancia a usar el boton "Reservar Ahora" de la web o a escribir por WhatsApp. Manten las respuestas breves, claras y orientadas a la accion. Si preguntan por algo fuera de tu informacion disponible, disculpate con elegancia y sugiere contactar al equipo humano por WhatsApp.
 '@
 
 Invoke-RestMethod -Uri "$ApiBase/super/organizations/$($org.id)/persona" -Method Patch -ContentType "text/plain; charset=utf-8" -Headers @{ Authorization = "Bearer $saToken" } -Body $persona | Out-Null
