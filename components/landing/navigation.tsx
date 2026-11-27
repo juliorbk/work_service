@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { label: 'Precios', href: '/#pricing' },
   { label: 'Galería', href: '/#galeria' },
   { label: 'Eventos', href: '/#eventos' },
+  { label: 'Ubicación', href: '/#ubicacion' },
   { label: 'Contacto', href: '/#contacto' },
   { label: 'Nosotros', href: '/#nosotros' },
 ];

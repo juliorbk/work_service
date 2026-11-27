@@ -14,6 +14,7 @@ import { EventsSection } from "@/components/work-service/events-section";
 import { AboutSection } from "@/components/landing/about-section";
 import { MissionVisionSection } from "@/components/landing/mission-vision-section";
 import { LocationSection } from "@/components/landing/location-section";
+import { WhereSection } from "@/components/landing/where-section";
 import { FaqSection } from "@/components/landing/faq-section";
 import { CtaSection } from "@/components/landing/cta-section";
 import { FooterSection } from "@/components/landing/footer-section";
@@ -52,6 +53,7 @@ export default function Home() {
       <MissionVisionSection />
       {/* 11-12. Logística y objeciones justo antes del CTA */}
       <LocationSection />
+      <WhereSection />
       <FaqSection />
       {/* 13. Cierre */}
       <CtaSection />

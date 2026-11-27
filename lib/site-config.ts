@@ -321,6 +321,16 @@ export function whatsappUrl(message?: string): string {
   return message ? `${base}?text=${encodeURIComponent(message)}` : base;
 }
 
+/** Embed de Google Maps para la dirección del negocio. */
+export function googleMapsEmbedUrl(): string {
+  return `https://www.google.com/maps?q=${encodeURIComponent(FULL_ADDRESS)}&output=embed`;
+}
+
+/** Enlace de Google Maps para obtener direcciones hacia el negocio. */
+export function googleMapsDirectionsUrl(): string {
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(FULL_ADDRESS)}`;
+}
+
 /** Mensaje de reserva para un espacio específico. */
 export function spaceBookingMessage(spaceName: string): string {
   return `¡Hola! Me interesa reservar el espacio "${spaceName}" en Work Services. ¿Podrían darme más información?`;
